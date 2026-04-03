@@ -85,7 +85,7 @@ write your analyst notes from the case. click confirm and youre finished! Next c
 <br />
 <br />
 Lastly, the alert triggered was a True Positive because the security system correctly identified IDOR payloads being delivered to the web server :  <br/>
-<img src="https://i.imgur.com/G8Ekp7f.jpeg" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/G8Ekp7f.jpeg" height="60%" width="60%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 </p>
